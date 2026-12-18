@@ -10,5 +10,6 @@ docker compose up
 
 To start container subsequently:
 ```
-docker container start mysql
+docker container start opensearch
+docker container start opensearch-dashboards
 ```
